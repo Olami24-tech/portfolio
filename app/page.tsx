@@ -20,7 +20,7 @@ const projects = [
   {
       title: 'AWS Infrastructure CI/CD Pipeline',
     description:
-      'Built a GitHub Actions pipeline that validates CloudFormation templates on pull requests and deploys AWS stack updates after merging changes...',
+      'Built a GitHub Actions pipeline that validates CloudFormation templates on pull requests and deploys AWS stack updates after merging changes.',
     tags: ['CloudFormation', 'GitHub Actions', 'IAM', 'S3'],
     href: 'https://github.com/olami24-tech/Aws-cicd-pipeline',
   },
